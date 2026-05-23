@@ -1,0 +1,13 @@
+[project]
+name = "automation-testing"
+version = "0.1.0"
+description = "Automation Testing untuk Login Page - The Internet Herokuapp"
+requires-python = ">=3.10"
+dependencies = [
+    "pytest>=8.0.0",
+    "selenium>=4.0.0",
+    "webdriver-manager>=4.0.0",
+]
+
+[tool.pytest.ini_options]
+verbose = true
